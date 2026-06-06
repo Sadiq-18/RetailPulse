@@ -1,0 +1,4 @@
+Product,Current_Stock,Forecast_Demand,Suggested_Reorder,Status
+Product A,100,377,277,Low Stock
+Product B,50,377,327,Low Stock
+Product C,20,377,357,Low Stock
